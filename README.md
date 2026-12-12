@@ -29,7 +29,7 @@ never let AI write codes for you.
 
 I also suffered a lot because of my system. It was so slow and at some point i lost unsaved changes. I cried lol
 <h1>I used KiCad</h1>
-here are some images too
+<h2>Here are some images</h2> <br>
 
 <img width="371" height="187" alt="rest" src="https://github.com/user-attachments/assets/776dd708-15b0-44aa-b97e-a1a4292c5c04" />
 <img width="1366" height="768" alt="warning" src="https://github.com/user-attachments/assets/46826193-0538-4b81-8347-3042e8b767af" />

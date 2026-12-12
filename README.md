@@ -1,4 +1,4 @@
-<img width="3455" height="2160" alt="2d" src="https://github.com/user-attachments/assets/55c4fb00-4522-4ed3-b0c5-a19354903fb2" /><h1>Starbie</h1>
+<h1>Starbie</h1>
 <h2>Description</h2>
 This is my very first hardware project.
 i followed the starbie guide on halflife.

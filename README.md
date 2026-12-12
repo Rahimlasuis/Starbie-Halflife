@@ -1,4 +1,4 @@
-<h1>Starbie</h1>
+<img width="3455" height="2160" alt="2d" src="https://github.com/user-attachments/assets/55c4fb00-4522-4ed3-b0c5-a19354903fb2" /><h1>Starbie</h1>
 <h2>Description</h2>
 This is my very first hardware project.
 i followed the starbie guide on halflife.
@@ -38,6 +38,12 @@ here are some images too
 <img width="723" height="600" alt="adding" src="https://github.com/user-attachments/assets/e718c17a-feb7-43c4-9d02-baa0a5b6a38c" />
 
 
-<h2>Final Image</h2>
-<img width="1366" height="768" alt="sharp" src="https://github.com/user-attachments/assets/41b3cde5-7a33-45d9-8ddb-8919f115ed41" />
+<h2>Final Images</h2>
+
+
+
+<img width="3455" height="2160" alt="2d" src="https://github.com/user-attachments/assets/4c18b243-3882-4c3e-ad71-508fce94b05c" />
+<img width="3455" height="2160" alt="3d" src="https://github.com/user-attachments/assets/560c06e6-2999-483b-84fe-f4123bcbc5c3" />
+
+
 
